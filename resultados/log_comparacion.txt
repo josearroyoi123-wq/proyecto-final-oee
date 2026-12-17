@@ -1,0 +1,68 @@
+Ajuste IA
+  vuelta 1 mant: 0.2 -> 0.6917
+  vuelta 1 vel: 0.5 -> 0.7049
+  vuelta 1 cal: 0.1 -> 0.7079
+  vuelta 2 mant: 0.3 -> 0.7090
+  vuelta 2 vel: 0.5 -> 0.7090
+  vuelta 2 cal: 0.1 -> 0.7090
+Ajuste reglas
+  vuelta 1 mant: 0.45 -> 0.6925
+  vuelta 1 vel: 0.08 -> 0.7131
+  vuelta 1 cal: 0.45 -> 0.7161
+  vuelta 2 mant: 0.65 -> 0.7177
+  vuelta 2 vel: 0.08 -> 0.7177
+  vuelta 2 cal: 0.45 -> 0.7177
+Prueba
+                     Práctica actual  Reglas sobre sensores        IA  IA solo averías  IA solo rendimiento  IA solo calidad
+disponibilidad                0.8146                 0.8316    0.8353           0.8406               0.8106           0.8095
+rendimiento                   0.8526                 0.9059    0.8906           0.8683               0.8875           0.8528
+calidad                       0.9437                 0.9515    0.9527           0.9450               0.9437           0.9511
+oee                           0.6554                 0.7168    0.7087           0.6897               0.6789           0.6566
+averias                      62.5750                21.5450   18.5050          18.6150              62.3350          62.2400
+mant                          0.0000                81.0650   83.4150          82.6900               0.0000           0.0000
+vel                           0.0000               111.8250   50.7350           0.0000             105.2550           0.0000
+cal                           0.0000               158.5700  200.1900           0.0000               0.0000         284.1750
+mejora_rel                    0.0000                 0.0937    0.0813           0.0524               0.0359           0.0018
+mejora_pp                     0.0000                 6.1439    5.3289           3.4334               2.3505           0.1211
+ic_rel_inf                    0.0000                 0.0926    0.0802           0.0513               0.0349           0.0010
+ic_rel_sup                    0.0000                 0.0949    0.0824           0.0536               0.0368           0.0027
+replicas_sobre_meta           0.0000                 0.2200    0.0100           0.0000               0.0000           0.0000
+Sensibilidad
+{
+  "umbrales_ia": {
+    "mant": 0.3,
+    "vel": 0.5,
+    "cal": 0.1
+  },
+  "umbrales_reglas": {
+    "mant": 0.65,
+    "vel": 0.08,
+    "cal": 0.45
+  },
+  "meta_cumplida": false,
+  "sens_cuantiles": [
+    0.012907543153847846,
+    0.055385732985890446,
+    0.09907048741036704
+  ],
+  "sens_sobre_meta": 0.045,
+  "sens_negativa": 0.0125,
+  "correlaciones": {
+    "duracion_acciones": -0.44763486021787635,
+    "ruido_sensor": -0.25861942887143047,
+    "frecuencia_subitas": -0.16793392458702866,
+    "cuadrillas": -0.08824696466723889,
+    "defectos_deriva": -0.03198432490203064,
+    "frecuencia_deterioro": 0.01157332233326458,
+    "antelacion": 0.09323552022200139,
+    "eficacia": 0.39930193313708207,
+    "desgaste": 0.4339345245907787,
+    "reparacion": 0.44661916636978977
+  },
+  "por_cuadrillas": {
+    "1.0": 0.05624027951666166,
+    "2.0": 0.056437383029932175,
+    "3.0": 0.05239475546648764
+  },
+  "minutos": 8.272208905220031
+}

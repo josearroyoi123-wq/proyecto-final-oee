@@ -1,0 +1,23 @@
+{
+  "registros": 210240,
+  "averias": 222,
+  "disponibilidad": 0.8184647103950902,
+  "rendimiento": 0.8510062093788247,
+  "calidad": 0.9439383258769426,
+  "oee": 0.6574705546934502,
+  "filas_fallo": {
+    "entrenamiento": 110898,
+    "validacion": 27554,
+    "prueba": 30184
+  },
+  "filas_vel": {
+    "entrenamiento": 108891,
+    "validacion": 27054,
+    "prueba": 29726
+  },
+  "filas_cal": {
+    "entrenamiento": 107579,
+    "validacion": 26751,
+    "prueba": 29417
+  }
+}

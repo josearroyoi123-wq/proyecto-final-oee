@@ -1,0 +1,72 @@
+Datos
+Entrenamiento
+  y_fallo: 554895 filas de entrenamiento
+  y_vel: 544671 filas de entrenamiento
+  y_cal: 538769 filas de entrenamiento
+  y_fallo: 110898 filas de entrenamiento
+  m_vel: 108891 filas de entrenamiento
+  m_cal: 107579 filas de entrenamiento
+  y_fallo: 554895 filas de entrenamiento
+  m_vel: 544671 filas de entrenamiento
+  m_cal: 538769 filas de entrenamiento
+               variante modulo metrica  valor
+   Clasificadores 1 año   mant  PR-AUC 0.7094
+   Clasificadores 1 año    vel  PR-AUC 0.9373
+   Clasificadores 1 año    cal  PR-AUC 0.4223
+  Clasificadores 5 años   mant  PR-AUC 0.7509
+  Clasificadores 5 años    vel  PR-AUC 0.9408
+  Clasificadores 5 años    cal  PR-AUC 0.4462
+ Pérdida prevista 1 año   mant  PR-AUC 0.7094
+ Pérdida prevista 1 año    vel     MAE 0.0167
+ Pérdida prevista 1 año    cal     MAE 0.0129
+Pérdida prevista 5 años   mant  PR-AUC 0.7509
+Pérdida prevista 5 años    vel     MAE 0.0163
+Pérdida prevista 5 años    cal     MAE 0.0129
+Ajuste Clasificadores 5 años
+  vuelta 1 mant: 0.15 -> 0.6941
+  vuelta 1 vel: 0.05 -> 0.7127
+  vuelta 1 cal: None -> 0.7127
+  vuelta 2 mant: 0.2 -> 0.7154
+  vuelta 2 vel: 0.05 -> 0.7154
+  vuelta 2 cal: None -> 0.7154
+Ajuste Pérdida prevista 1 año
+  vuelta 1 mant: 0.15 -> 0.6930
+  vuelta 1 vel: 0.08 -> 0.7262
+  vuelta 1 cal: 0.07 -> 0.7302
+  vuelta 2 mant: 0.2 -> 0.7310
+  vuelta 2 vel: 0.07 -> 0.7313
+  vuelta 2 cal: 0.08 -> 0.7314
+Ajuste Pérdida prevista 5 años
+  vuelta 1 mant: 0.15 -> 0.6941
+  vuelta 1 vel: 0.1 -> 0.7174
+  vuelta 1 cal: 0.07 -> 0.7177
+  vuelta 2 mant: 0.2 -> 0.7251
+  vuelta 2 vel: 0.09 -> 0.7277
+  vuelta 2 cal: 0.06 -> 0.7279
+Prueba única
+                     Práctica actual  IA reajustada (iteración 2)  Reglas reajustadas (iteración 2)  Clasificadores 5 años  Pérdida prevista 1 año  Pérdida prevista 5 años
+disponibilidad                0.8145                       0.8348                            0.8217                 0.8341                  0.8201                   0.8198
+rendimiento                   0.8529                       0.8984                            0.9290                 0.9070                  0.9364                   0.9283
+calidad                       0.9434                       0.9526                            0.9520                 0.9452                  0.9506                   0.9544
+oee                           0.6554                       0.7144                            0.7267                 0.7151                  0.7300                   0.7264
+averias                      62.9000                      18.8700                           19.0550                18.1600                 18.1400                  17.5400
+mant                          0.0000                      81.2650                          115.3850               105.2450                 89.0100                 131.0550
+vel                           0.0000                      77.2700                          296.2500                90.4450                527.2450                 248.9800
+cal                           0.0000                     197.6400                          157.2300                 0.0000                105.2000                 271.4500
+validacion                       NaN                          NaN                               NaN                 0.7154                  0.7314                   0.7279
+mejora_rel                    0.0000                       0.0901                            0.1089                 0.0912                  0.1138                   0.1084
+mejora_pp                     0.0000                       5.9039                            7.1375                 5.9740                  7.4604                   7.1050
+ic_rel_inf                    0.0000                       0.0890                            0.1079                 0.0902                  0.1127                   0.1073
+ic_rel_sup                    0.0000                       0.0912                            0.1100                 0.0923                  0.1150                   0.1096
+replicas_sobre_meta           0.0000                       0.0950                            0.8950                 0.1250                  0.9450                   0.8800
+Sensibilidad de la propuesta: Pérdida prevista 1 año
+{
+  "propuesta": "Pérdida prevista 1 año",
+  "cuantiles": [
+    0.004533998368759755,
+    0.06565320546353626,
+    0.1266235517285913
+  ],
+  "sobre_meta": 0.1775,
+  "negativa": 0.04
+}

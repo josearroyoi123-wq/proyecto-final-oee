@@ -1,0 +1,34 @@
+politica,duracion_acciones,ruido_sensor,escenarios,mediana_mejora_pct,escenarios_meta_pct
+IA (registrada),"0,7-1,0","0,7-1,0",24,8.1,
+IA (registrada),"0,7-1,0","1,0-1,4",32,6.9,
+IA (registrada),"0,7-1,0","1,4-2,0",32,7.1,
+IA (registrada),"1,0-1,4","0,7-1,0",28,6.1,
+IA (registrada),"1,0-1,4","1,0-1,4",36,5.6,
+IA (registrada),"1,0-1,4","1,4-2,0",64,5.5,
+IA (registrada),"1,4-2,0","0,7-1,0",47,5.4,
+IA (registrada),"1,4-2,0","1,0-1,4",49,5.3,
+IA (registrada),"1,4-2,0","1,4-2,0",88,3.6,
+IA (registrada),zona favorable,,11,9.2,36.4
+IA (registrada),todos,,400,5.5,4.5
+Reglas reajustadas,"0,7-1,0","0,7-1,0",24,10.7,
+Reglas reajustadas,"0,7-1,0","1,0-1,4",32,9.3,
+Reglas reajustadas,"0,7-1,0","1,4-2,0",32,8.6,
+Reglas reajustadas,"1,0-1,4","0,7-1,0",28,8.4,
+Reglas reajustadas,"1,0-1,4","1,0-1,4",36,7.2,
+Reglas reajustadas,"1,0-1,4","1,4-2,0",64,5.9,
+Reglas reajustadas,"1,4-2,0","0,7-1,0",47,6.4,
+Reglas reajustadas,"1,4-2,0","1,0-1,4",49,6.2,
+Reglas reajustadas,"1,4-2,0","1,4-2,0",88,3.2,
+Reglas reajustadas,zona favorable,,11,12.4,81.8
+Reglas reajustadas,todos,,400,6.7,14.5
+IA rediseñada,"0,7-1,0","0,7-1,0",24,11.0,
+IA rediseñada,"0,7-1,0","1,0-1,4",32,9.5,
+IA rediseñada,"0,7-1,0","1,4-2,0",32,8.5,
+IA rediseñada,"1,0-1,4","0,7-1,0",28,8.7,
+IA rediseñada,"1,0-1,4","1,0-1,4",36,7.4,
+IA rediseñada,"1,0-1,4","1,4-2,0",64,5.9,
+IA rediseñada,"1,4-2,0","0,7-1,0",47,6.2,
+IA rediseñada,"1,4-2,0","1,0-1,4",49,6.3,
+IA rediseñada,"1,4-2,0","1,4-2,0",88,3.5,
+IA rediseñada,zona favorable,,11,12.2,81.8
+IA rediseñada,todos,,400,6.6,17.8

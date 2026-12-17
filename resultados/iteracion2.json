@@ -1,0 +1,47 @@
+{
+  "propuesta": "Reglas reajustadas",
+  "disenos": {
+    "IA reajustada": {
+      "mant": [
+        "ia",
+        0.3
+      ],
+      "vel": [
+        "ia",
+        0.2
+      ],
+      "cal": [
+        "ia",
+        0.1
+      ]
+    },
+    "Reglas reajustadas": {
+      "mant": [
+        "regla",
+        0.45
+      ],
+      "vel": [
+        "regla",
+        0.04
+      ],
+      "cal": [
+        "regla",
+        0.45
+      ]
+    },
+    "Híbrida": {
+      "mant": [
+        "regla",
+        0.45
+      ],
+      "vel": [
+        "regla",
+        0.04
+      ],
+      "cal": [
+        "regla",
+        0.45
+      ]
+    }
+  }
+}

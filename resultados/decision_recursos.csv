@@ -1,0 +1,6 @@
+prueba,politica,mejora_oee_pct,semilla_prueba,ordenes_maquina_dia,ajustes_velocidad_maquina_dia,horas_proactivas,horas_correctivo_evitadas,balance_horas
+Prueba registrada,IA solo averías,5.2,5005,0.15,0.0,207,598,391
+Prueba registrada,IA (registrada),8.1,5005,0.62,0.09,284,599,315
+Prueba registrada,Reglas (registrada),9.4,5005,0.65,0.21,298,558,260
+Iteración 3,Reglas reajustadas,10.9,8888,1.05,0.55,476,596,120
+Iteración 3,IA rediseñada,11.4,8888,1.34,0.98,512,609,96

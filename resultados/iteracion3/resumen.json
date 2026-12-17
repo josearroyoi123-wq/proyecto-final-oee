@@ -1,0 +1,10 @@
+{
+  "propuesta": "Pérdida prevista 1 año",
+  "cuantiles": [
+    0.004533998368759755,
+    0.06565320546353626,
+    0.1266235517285913
+  ],
+  "sobre_meta": 0.1775,
+  "negativa": 0.04
+}

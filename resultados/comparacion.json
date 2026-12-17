@@ -1,0 +1,38 @@
+{
+  "umbrales_ia": {
+    "mant": 0.3,
+    "vel": 0.5,
+    "cal": 0.1
+  },
+  "umbrales_reglas": {
+    "mant": 0.65,
+    "vel": 0.08,
+    "cal": 0.45
+  },
+  "meta_cumplida": false,
+  "sens_cuantiles": [
+    0.012907543153847846,
+    0.055385732985890446,
+    0.09907048741036704
+  ],
+  "sens_sobre_meta": 0.045,
+  "sens_negativa": 0.0125,
+  "correlaciones": {
+    "duracion_acciones": -0.44763486021787635,
+    "ruido_sensor": -0.25861942887143047,
+    "frecuencia_subitas": -0.16793392458702866,
+    "cuadrillas": -0.08824696466723889,
+    "defectos_deriva": -0.03198432490203064,
+    "frecuencia_deterioro": 0.01157332233326458,
+    "antelacion": 0.09323552022200139,
+    "eficacia": 0.39930193313708207,
+    "desgaste": 0.4339345245907787,
+    "reparacion": 0.44661916636978977
+  },
+  "por_cuadrillas": {
+    "1.0": 0.05624027951666166,
+    "2.0": 0.056437383029932175,
+    "3.0": 0.05239475546648764
+  },
+  "minutos": 8.272208905220031
+}

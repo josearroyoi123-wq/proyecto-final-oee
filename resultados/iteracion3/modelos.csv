@@ -1,0 +1,13 @@
+variante,modulo,metrica,valor
+Clasificadores 1 año,mant,PR-AUC,0.709360377492832
+Clasificadores 1 año,vel,PR-AUC,0.9373149204046967
+Clasificadores 1 año,cal,PR-AUC,0.4222760361004319
+Clasificadores 5 años,mant,PR-AUC,0.750921339968242
+Clasificadores 5 años,vel,PR-AUC,0.9407662461888351
+Clasificadores 5 años,cal,PR-AUC,0.4462067988077056
+Pérdida prevista 1 año,mant,PR-AUC,0.709360377492832
+Pérdida prevista 1 año,vel,MAE,0.016718869501409897
+Pérdida prevista 1 año,cal,MAE,0.012911501542593974
+Pérdida prevista 5 años,mant,PR-AUC,0.750921339968242
+Pérdida prevista 5 años,vel,MAE,0.016254310577771495
+Pérdida prevista 5 años,cal,MAE,0.012853122072311237

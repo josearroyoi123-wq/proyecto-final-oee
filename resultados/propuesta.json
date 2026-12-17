@@ -1,0 +1,22 @@
+{
+  "cuantiles": [
+    -0.0003510813945520815,
+    0.06667546444117134,
+    0.12444859693950773
+  ],
+  "sobre_meta": 0.145,
+  "negativa": 0.0525,
+  "gana_a_ia": 0.72,
+  "correlaciones": {
+    "duracion_acciones": -0.5287883674272964,
+    "ruido_sensor": -0.41545965912286953,
+    "frecuencia_subitas": -0.1329306433165207,
+    "cuadrillas": -0.11784015407482107,
+    "frecuencia_deterioro": -0.06668685429283933,
+    "defectos_deriva": -0.000785254907843174,
+    "antelacion": 0.07051469071681697,
+    "eficacia": 0.33749854686591785,
+    "reparacion": 0.36156300976881106,
+    "desgaste": 0.44604916280726753
+  }
+}
